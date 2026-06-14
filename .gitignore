@@ -1,0 +1,14 @@
+# Writer Assistant workspace (sessions, converted markdown, extracted media)
+.wa/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.atl/
